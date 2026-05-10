@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="QuickSnacks – Healthy, tasty snacks for every mood." />
+  <title>QuickSnacks – Healthy Snacks for Every Mood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assests/icon.png" style="height: max-content;width: max-content;">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="fixed-top">
+    <div class="nav-inner d-flex align-items-center justify-content-between px-4 py-3">
+      <a href="#index.html" class="nav-logo">Quick<span>Snacks</span></a>
+
+      <ul class="nav-links d-none d-lg-flex gap-4 mb-0 ps-0 list-unstyled align-items-center">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#recipes">Recipes</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3">
+        <!-- Search -->
+        <div class="nav-search-wrap position-relative d-flex align-items-center" id="navSearchWrap">
+          <div class="search-box" id="searchBox">
+            <input type="text" id="searchInput" placeholder="Search recipes, categories…" autocomplete="off" />
+          </div>
+          <button class="search-toggle-btn" id="searchToggleBtn" title="Search">
+            <i class="fas fa-search" id="searchIcon"></i>
+          </button>
+          <div class="search-results" id="searchResults"></div>
+        </div>
+
+        <button class="theme-toggle d-none d-lg-flex align-items-center" id="themeToggle">
+          <i class="fas fa-moon" id="themeIcon"></i> <span id="themeLabel" class="mx-1">Dark</span>
+        </button>
+
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger d-lg-none border-0 bg-transparent p-1" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-search-wrap mb-2">
+      <i class="fas fa-search"></i>
+      <input type="text" id="mobileSearchInput" placeholder="Search recipes, categories…" autocomplete="off" />
+    </div>
+    <a href="#hero">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#recipes">Recipes</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero"
+    class="d-flex align-items-center justify-content-center text-center position-relative overflow-hidden">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content position-relative z-2 px-3">
+      <div class="hero-badge mb-4">
+        <i class="fas fa-leaf me-2"></i> 100% Natural & Wholesome
+      </div>
+      <h1 class="hero-title">Healthy Snacks for <em>Every Mood</em></h1>
+      <p class="hero-sub mx-auto">Quick, nourishing, and outrageously delicious — discover snack recipes that fuel your
+        day without the guilt.</p>
+      <div class="hero-btns d-flex gap-3 justify-content-center flex-wrap">
+        <a href="#recipes" class="btn-primary-custom"><i class="fas fa-utensils me-2"></i>Explore Recipes</a>
+        <a href="#gallery" class="btn-ghost"><i class="fas fa-play-circle me-2"></i>Watch Gallery</a>
+      </div>
+    </div>
+    <div class="hero-stats position-absolute z-2">
+      <div class="hero-stat">
+        <div class="hero-stat-num">150+</div>
+        <div class="hero-stat-label">Recipes</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">40K</div>
+        <div class="hero-stat-label">Happy Fans</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">4.9★</div>
+        <div class="hero-stat-label">Rating</div>
+      </div>
+    </div>
+    <div class="scroll-indicator position-absolute z-2">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+  <div class="accent-stripe"></div>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section id="categories">
+    <div class="container-custom">
+      <div class="reveal">
+        <div class="section-eyebrow">Explore</div>
+        <h2 class="section-title">Browse by Category</h2>
+        <p class="section-subtitle">From energizing bites to kid-approved treats — every craving covered.</p>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-12 col-sm-6 col-xl-3 reveal">
+          <div class="cat-card h-100">
+            <div class="cat-img-wrap">
+              <img src="assests/healty.jfif" alt="Healthy Snacks" loading="lazy" />
+              <span class="cat-badge">Popular</span>
+            </div>
+            <div class="cat-body">
+              <div class="cat-title">Healthy Snacks</div>
+              <p class="cat-desc">Nutrient-dense bites packed with vitamins and energy to keep you going all day long.
+              </p>
+              <a class="btn-view" href="#recipes">View Recipes <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3 reveal">
+          <div class="cat-card h-100">
+            <div class="cat-img-wrap">
+              <img src="assests/snacks img3.jpg" alt="Snacks for Kids" loading="lazy" />
+              <span class="cat-badge" style="background:var(--accent2)">Kids Fave</span>
+            </div>
+            <div class="cat-body">
+              <div class="cat-title">Snacks for Kids</div>
+              <p class="cat-desc">Fun, colorful, and healthy snacks that kids actually want to eat — and parents
+                approve.</p>
+              <a class="btn-view" href="#recipes">View Recipes <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3 reveal">
+          <div class="cat-card h-100">
+            <div class="cat-img-wrap">
+              <img src="assests/easy on .jfif" alt="Easy on Stomach" loading="lazy" />
+              <span class="cat-badge" style="background:var(--accent3);color:#1a1208">Gentle</span>
+            </div>
+            <div class="cat-body">
+              <div class="cat-title">Easy on Stomach</div>
+              <p class="cat-desc">Light, soothing recipes designed for sensitive digestive systems and peaceful
+                evenings.</p>
+              <a class="btn-view" href="#recipes">View Recipes <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3 reveal">
+          <div class="cat-card h-100">
+            <div class="cat-img-wrap">
+              <img src="assests/smoothie img 1.jpg" alt="Smoothies" loading="lazy" />
+              <span class="cat-badge" style="background:#7b5ea7">Trending</span>
+            </div>
+            <div class="cat-body">
+              <div class="cat-title">Smoothies</div>
+              <p class="cat-desc">Blended goodness bursting with fruits, greens, and natural superfoods in minutes.</p>
+              <a class="btn-view" href="#recipes">View Recipes <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECIPES ===== -->
+  <section id="recipes">
+    <div class="container-custom">
+      <div class="reveal">
+        <div class="section-eyebrow">Made Fresh</div>
+        <h2 class="section-title">Featured Recipes</h2>
+        <p class="section-subtitle">Step-by-step goodness — ready in minutes, loved every time.</p>
+      </div>
+      <div class="row g-4 mt-2">
+
+        <!-- Recipe 1 -->
+        <div class="col-12 col-md-6 col-lg-4 reveal">
+          <div class="recipe-card h-100">
+            <div class="recipe-img-wrap">
+              <img src="assests/avacado toast 2.png" alt="Avocado Toast" loading="lazy" />
+              <div class="recipe-time-badge"><i class="fas fa-clock me-1"></i>10 min</div>
+            </div>
+            <div class="recipe-body">
+              <div class="recipe-tags d-flex gap-2 mb-2">
+                <span class="recipe-tag">Vegan</span><span class="recipe-tag">Quick</span>
+              </div>
+              <div class="recipe-name">Avocado Toast</div>
+              <div class="recipe-meta d-flex gap-3 my-2">
+                <div class="recipe-meta-item"><i class="fas fa-users me-1"></i>2 servings</div>
+                <div class="recipe-meta-item"><i class="fas fa-fire me-1"></i>280 kcal</div>
+              </div>
+              <div class="recipe-ingredients">
+                <h5>Ingredients</h5>
+                <ul>
+                  <li>Sourdough bread</li>
+                  <li>Avocado</li>
+                  <li>Lemon</li>
+                  <li>Salt & pepper</li>
+                  <li>Chili flakes</li>
+                </ul>
+              </div>
+              <div class="recipe-nutrition d-flex gap-3 my-3">
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">280</div>
+                  <div class="nutr-label">Calories</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">14g</div>
+                  <div class="nutr-label">Protein</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">8g</div>
+                  <div class="nutr-label">Fiber</div>
+                </div>
+              </div>
+              <button class="btn-recipe w-100"><i class="fas fa-book-open me-2"></i>View Full Recipe</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 2 -->
+        <div class="col-12 col-md-6 col-lg-4 reveal">
+          <div class="recipe-card h-100">
+            <div class="recipe-img-wrap">
+              <img src="assests/smoothie img 1.jpg" alt="Fruit Smoothie" loading="lazy" />
+              <div class="recipe-time-badge"><i class="fas fa-clock me-1"></i>5 min</div>
+            </div>
+            <div class="recipe-body">
+              <div class="recipe-tags d-flex gap-2 mb-2">
+                <span class="recipe-tag">Vegan</span><span class="recipe-tag">Kids</span>
+              </div>
+              <div class="recipe-name">Tropical Fruit Smoothie</div>
+              <div class="recipe-meta d-flex gap-3 my-2">
+                <div class="recipe-meta-item"><i class="fas fa-users me-1"></i>2 servings</div>
+                <div class="recipe-meta-item"><i class="fas fa-fire me-1"></i>190 kcal</div>
+              </div>
+              <div class="recipe-ingredients">
+                <h5>Ingredients</h5>
+                <ul>
+                  <li>Mango</li>
+                  <li>Banana</li>
+                  <li>Coconut milk</li>
+                  <li>Spinach</li>
+                  <li>Chia seeds</li>
+                </ul>
+              </div>
+              <div class="recipe-nutrition d-flex gap-3 my-3">
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">190</div>
+                  <div class="nutr-label">Calories</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">5g</div>
+                  <div class="nutr-label">Protein</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">6g</div>
+                  <div class="nutr-label">Fiber</div>
+                </div>
+              </div>
+              <button class="btn-recipe w-100"><i class="fas fa-book-open me-2"></i>View Full Recipe</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 3 -->
+        <div class="col-12 col-md-6 col-lg-4 reveal">
+          <div class="recipe-card h-100">
+            <div class="recipe-img-wrap">
+              <img src="assests/oats bowl.jfif" alt="Oats Energy Balls" loading="lazy" />
+              <div class="recipe-time-badge"><i class="fas fa-clock me-1"></i>20 min</div>
+            </div>
+            <div class="recipe-body">
+              <div class="recipe-tags d-flex gap-2 mb-2">
+                <span class="recipe-tag">Gluten-free</span><span class="recipe-tag">No-bake</span>
+              </div>
+              <div class="recipe-name">Oats Energy Balls</div>
+              <div class="recipe-meta d-flex gap-3 my-2">
+                <div class="recipe-meta-item"><i class="fas fa-users me-1"></i>12 balls</div>
+                <div class="recipe-meta-item"><i class="fas fa-fire me-1"></i>120 kcal</div>
+              </div>
+              <div class="recipe-ingredients">
+                <h5>Ingredients</h5>
+                <ul>
+                  <li>Rolled oats</li>
+                  <li>Honey</li>
+                  <li>Peanut butter</li>
+                  <li>Dark choc chips</li>
+                  <li>Flax seeds</li>
+                </ul>
+              </div>
+              <div class="recipe-nutrition d-flex gap-3 my-3">
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">120</div>
+                  <div class="nutr-label">Calories</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">4g</div>
+                  <div class="nutr-label">Protein</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">3g</div>
+                  <div class="nutr-label">Fiber</div>
+                </div>
+              </div>
+              <button class="btn-recipe w-100"><i class="fas fa-book-open me-2"></i>View Full Recipe</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 4 -->
+        <div class="col-12 col-md-6 col-lg-4 reveal">
+          <div class="recipe-card h-100">
+            <div class="recipe-img-wrap">
+              <img src="assests/pan cake.jfif" alt="Banana Pancakes" loading="lazy" />
+              <div class="recipe-time-badge"><i class="fas fa-clock me-1"></i>15 min</div>
+            </div>
+            <div class="recipe-body">
+              <div class="recipe-tags d-flex gap-2 mb-2">
+                <span class="recipe-tag">Gluten-free</span><span class="recipe-tag">Kids</span>
+              </div>
+              <div class="recipe-name">Banana Pancakes</div>
+              <div class="recipe-meta d-flex gap-3 my-2">
+                <div class="recipe-meta-item"><i class="fas fa-users me-1"></i>4 servings</div>
+                <div class="recipe-meta-item"><i class="fas fa-fire me-1"></i>160 kcal</div>
+              </div>
+              <div class="recipe-ingredients">
+                <h5>Ingredients</h5>
+                <ul>
+                  <li>Ripe bananas</li>
+                  <li>Eggs</li>
+                  <li>Oat flour</li>
+                  <li>Vanilla</li>
+                  <li>Cinnamon</li>
+                </ul>
+              </div>
+              <div class="recipe-nutrition d-flex gap-3 my-3">
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">160</div>
+                  <div class="nutr-label">Calories</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">7g</div>
+                  <div class="nutr-label">Protein</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">4g</div>
+                  <div class="nutr-label">Fiber</div>
+                </div>
+              </div>
+              <button class="btn-recipe w-100"><i class="fas fa-book-open me-2"></i>View Full Recipe</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 5 -->
+        <div class="col-12 col-md-6 col-lg-4 reveal">
+          <div class="recipe-card h-100">
+            <div class="recipe-img-wrap">
+              <img src="assests/smoothie img 3.jpg" alt="Yogurt Parfait" loading="lazy" />
+              <div class="recipe-time-badge"><i class="fas fa-clock me-1"></i>8 min</div>
+            </div>
+            <div class="recipe-body">
+              <div class="recipe-tags d-flex gap-2 mb-2">
+                <span class="recipe-tag">Probiotic</span><span class="recipe-tag">Breakfast</span>
+              </div>
+              <div class="recipe-name">Yogurt Parfait</div>
+              <div class="recipe-meta d-flex gap-3 my-2">
+                <div class="recipe-meta-item"><i class="fas fa-users me-1"></i>2 servings</div>
+                <div class="recipe-meta-item"><i class="fas fa-fire me-1"></i>220 kcal</div>
+              </div>
+              <div class="recipe-ingredients">
+                <h5>Ingredients</h5>
+                <ul>
+                  <li>Greek yogurt</li>
+                  <li>Granola</li>
+                  <li>Blueberries</li>
+                  <li>Honey</li>
+                  <li>Almonds</li>
+                </ul>
+              </div>
+              <div class="recipe-nutrition d-flex gap-3 my-3">
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">220</div>
+                  <div class="nutr-label">Calories</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">18g</div>
+                  <div class="nutr-label">Protein</div>
+                </div>
+                <div class="nutr-item text-center">
+                  <div class="nutr-val">5g</div>
+                  <div class="nutr-label">Fiber</div>
+                </div>
+              </div>
+              <button class="btn-recipe w-100"><i class="fas fa-book-open me-2"></i>View Full Recipe</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section id="reviews">
+    <div class="container-custom">
+      <div class="reveal">
+        <div class="section-eyebrow">Testimonials</div>
+        <h2 class="section-title">What Our Community Says</h2>
+        <p class="section-subtitle">Real stories from people who snack smarter every day.</p>
+      </div>
+      <div class="reviews-slider reveal">
+        <div class="reviews-track" id="reviewsTrack">
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">I've tried dozens of healthy snack apps and blogs, but QuickSnacks just gets it. The
+              avocado toast recipe changed my mornings completely. So simple, so satisfying.</p>
+            <div class="review-footer d-flex align-items-center gap-3">
+              <div class="review-avatar-placeholder">S</div>
+              <div>
+                <div class="review-name">Sara Ahmed</div>
+                <div class="review-role">Nutritionist, Karachi</div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">My kids absolutely love the banana pancakes! I never thought I could get them excited
+              about healthy food. QuickSnacks made it look so easy and fun.</p>
+            <div class="review-footer d-flex align-items-center gap-3">
+              <div class="review-avatar-placeholder">R</div>
+              <div>
+                <div class="review-name">Rania Malik</div>
+                <div class="review-role">Mom of 3, Lahore</div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">The energy ball recipe is now a weekly ritual. I prep a batch on Sunday and I'm
+              powered through the whole week. Best discovery of the year!</p>
+            <div class="review-footer d-flex align-items-center gap-3">
+              <div class="review-avatar-placeholder">A</div>
+              <div>
+                <div class="review-name">Arjun Verma</div>
+                <div class="review-role">Fitness Coach, Mumbai</div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">I have IBS and the "easy on stomach" recipes are a game changer. Finally a site that
+              caters to sensitive eaters without sacrificing any flavor.</p>
+            <div class="review-footer d-flex align-items-center gap-3">
+              <div class="review-avatar-placeholder">L</div>
+              <div>
+                <div class="review-name">Layla Hassan</div>
+                <div class="review-role">Designer, Dubai</div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">The yogurt parfait recipe has replaced my 3pm coffee habit. More energy, better mood.
+              QuickSnacks is genuinely life-improving food content.</p>
+            <div class="review-footer d-flex align-items-center gap-3">
+              <div class="review-avatar-placeholder">M</div>
+              <div>
+                <div class="review-name">Michael Torres</div>
+                <div class="review-role">Developer, Toronto</div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls d-flex justify-content-center gap-3 mt-4">
+          <button class="slider-btn" id="reviewPrev"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-btn" id="reviewNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STORES ===== -->
+  <section id="stores">
+    <div class="container-custom">
+      <div class="reveal">
+        <div class="section-eyebrow">Shop Fresh</div>
+        <h2 class="section-title">Where to Get Ingredients</h2>
+        <p class="section-subtitle">Find the freshest, most wholesome ingredients near you.</p>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-12 col-md-4 reveal">
+          <div class="store-card h-100">
+            <div class="store-img">
+              <img src="assests/shop 1.jfif" alt="Fresh Fruits Market" loading="lazy" />
+            </div>
+            <div class="store-body">
+              <div class="store-icon-row d-flex align-items-center gap-2 mb-2">
+                <div class="store-icon">🍊</div>
+                <div class="store-name">Fresh Fruits Market</div>
+              </div>
+              <div class="store-location mb-3"><i class="fas fa-map-marker-alt me-1"></i>Clifton Block 4, Karachi</div>
+              <div class="store-tags d-flex flex-wrap gap-2 mb-3">
+                <span class="store-tag">Seasonal</span><span class="store-tag">Local</span><span
+                  class="store-tag">Organic</span>
+              </div>
+              <button class="btn-directions" onclick="openMap('Fresh Fruits Market Karachi')"><i
+                  class="fas fa-directions me-2"></i>Get Directions</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 reveal">
+          <div class="store-card h-100">
+            <div class="store-img">
+              <img src="assests/shop 2.jfif" alt="Organic Store" loading="lazy" />
+            </div>
+            <div class="store-body">
+              <div class="store-icon-row d-flex align-items-center gap-2 mb-2">
+                <div class="store-icon">🌾</div>
+                <div class="store-name">Organic Store</div>
+              </div>
+              <div class="store-location mb-3"><i class="fas fa-map-marker-alt me-1"></i>DHA Phase 5, Karachi</div>
+              <div class="store-tags d-flex flex-wrap gap-2 mb-3">
+                <span class="store-tag">Certified</span><span class="store-tag">Non-GMO</span><span
+                  class="store-tag">Premium</span>
+              </div>
+              <button class="btn-directions" onclick="openMap('Organic Store DHA Karachi')"><i
+                  class="fas fa-directions me-2"></i>Get Directions</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 reveal">
+          <div class="store-card h-100">
+            <div class="store-img">
+              <img src="assests/shop 3.jfif" alt="Healthy Mart" loading="lazy" />
+            </div>
+            <div class="store-body">
+              <div class="store-icon-row d-flex align-items-center gap-2 mb-2">
+                <div class="store-icon">🛒</div>
+                <div class="store-name">Healthy Mart</div>
+              </div>
+              <div class="store-location mb-3"><i class="fas fa-map-marker-alt me-1"></i>Gulshan-e-Iqbal, Karachi</div>
+              <div class="store-tags d-flex flex-wrap gap-2 mb-3">
+                <span class="store-tag">Superfood</span><span class="store-tag">Vegan</span><span
+                  class="store-tag">Imports</span>
+              </div>
+              <button class="btn-directions" onclick="openMap('Healthy Mart Gulshan Karachi')"><i
+                  class="fas fa-directions me-2"></i>Get Directions</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery">
+    <div class="container-custom">
+      <div class="reveal">
+        <div class="section-eyebrow">Visual Feast</div>
+        <h2 class="section-title">Snack Gallery</h2>
+        <p class="section-subtitle">A celebration of color, freshness, and wholesome beauty.</p>
+      </div>
+      <div class="gallery-filter d-flex flex-wrap gap-2 my-4 reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fruits">Snacks</button>
+        <button class="filter-btn" data-filter="bowls">Smoothies</button>
+        <button class="filter-btn" data-filter="drinks">Meals</button>
+        <button class="filter-btn" data-filter="prep">Events</button>
+      </div>
+      <div class="row g-3" id="galleryContainer"></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container-custom">
+      <div class="reveal">
+        <div class="section-eyebrow">Get in Touch</div>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">Have questions, recipe ideas, or collaboration proposals? We'd love to hear from
+          you.</p>
+      </div>
+      <div class="row g-5 mt-2 align-items-start">
+        <!-- Info -->
+        <div class="col-12 col-lg-5 reveal">
+          <h3 class="mb-3">Let's Talk Snacks 🍃</h3>
+          <p class="text-muted mb-4">Reach out and our team will get back to you within 24 hours. We're always happy to
+            chat about food, nutrition, and how to make healthy eating more delicious.</p>
+          <div class="contact-items d-flex flex-column gap-3 mb-4">
+            <div class="contact-item d-flex align-items-start gap-3">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-item-text"><strong>Email</strong><span>hello@quicksnacks.com</span></div>
+            </div>
+            <div class="contact-item d-flex align-items-start gap-3">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-item-text"><strong>Phone</strong><span>+92 300 123 4567</span></div>
+            </div>
+            <!-- <div class="contact-item d-flex align-items-start gap-3">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-item-text"><strong>Address</strong><span>Block 4, Clifton, Karachi, Pakistan</span>
+              </div>
+            </div> -->
+          </div>
+          <div class="map-embed mb-4">
+            <div class="map-placeholder">
+              <!-- <i class="fas fa-map-marked-alt"></i> -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28938.740804172492!2d67.02940642537939!3d24.95445579284135!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb340e584b891c3%3A0x29b2cbc198ba2dbd!2sAptech%20Computer%20Education%20North%20Karachi%20Center!5e0!3m2!1sen!2s!4v1778386639102!5m2!1sen!2s"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+        <!-- Form -->
+        <div class="col-12 col-lg-7 reveal">
+          <form onsubmit="result(event)">
+            <div class="row g-3 mb-3">
+              <div class="col-12 col-sm-6">
+                <div class="form-group"><label>First Name</label><input type="text" id="name" placeholder="e.g. Ali" />
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="form-group"><label>Last Name</label><input type="text" id="last" placeholder="e.g. Ahmed" />
+                </div>
+              </div>
+            </div>
+            <div class="form-group mb-3"><label>Email</label><input type="email" id="email"
+                placeholder="e.g. ali@email.com" /></div>
+            <div class="form-group mb-3">
+              <label>Subject</label>
+              <select>
+                <option>Recipe Request</option>
+                <option>Collaboration</option>
+                <option>Store Partnership</option>
+                <option>General Inquiry</option>
+                <option>Feedback</option>
+              </select>
+            </div>
+            <div class="form-group mb-3"><label>Message</label><textarea
+                placeholder="Tell us about your healthy snack goals or questions..." id="message"></textarea>
+            </div>
+            <button type="submit" class="btn-submit"><i class="fas fa-paper-plane me-2"></i>Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container" style="max-width:1280px;">
+      <div class="row g-4 pb-5">
+        <div class="col-12 col-md-6 col-lg-4 footer-brand">
+          <div class="nav-logo mb-3">🌿 Quick<span>Snacks</span></div>
+          <p>Empowering healthier daily snacking through simple, joyful, wholesome recipes made for real life.</p>
+
+          <div class="footer-social d-flex gap-3">
+            <a href="https://www.instagram.com/aptechpk_official/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/APTECH.Pakistan"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.youtube.com/c/aptechlearning"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com/aptechltd"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <div class="footer-title">Quick Links</div>
+          <ul class="footer-links list-unstyled d-flex flex-column gap-2">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <div class="footer-title">Categories</div>
+          <ul class="footer-links list-unstyled d-flex flex-column gap-2">
+            <li><a href="#">Healthy Snacks</a></li>
+            <li><a href="#">Snacks for Kids</a></li>
+            <li><a href="#">Easy on Stomach</a></li>
+            <li><a href="#">Smoothies</a></li>
+            <li><a href="#">Meal Prep</a></li>
+            <li><a href="#">Desserts</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="footer-title">Newsletter</div>
+          <p style="font-size:.85rem;color:rgba(232,223,200,0.55);margin-bottom:16px;line-height:1.6;">Get fresh recipes
+            and snack ideas straight to your inbox every week.</p>
+          <div class="newsletter-form d-flex">
+            <input type="email" placeholder="Your email address" />
+            <button><i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex align-items-center justify-content-between flex-wrap gap-3 px-4 py-4">
+      <p class="mb-0">© 2025 QuickSnacks. All rights reserved. Made with 💚 for healthy living.</p>
+      <p class="mb-0">Privacy Policy · Terms of Use · Sitemap</p>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-close"><i class="fas fa-times"></i></div>
+    <img id="lightboxImg" src="" alt="Gallery image" />
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="navbar.js"></script>
+  <script src="search.js"></script>
+  <script src="scroll.js"></script>
+  <script src="theme.js"></script>
+  <script src="reviews.js"></script>
+  <script src="gallery.js"></script>
+  <script src="contact.js"></script>
+</body>
+
+</html>
